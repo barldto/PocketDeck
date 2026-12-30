@@ -1,141 +1,30 @@
 {
- "updated": "2026-12-29T02:44:54+0100",
+ "updated": "2026-12-30T02:48:02+0100",
  "checked": 500,
  "agree": 447,
- "corrected": 7,
- "noPrice": 32,
- "tcgdexMissing": 46,
+ "corrected": 0,
+ "noPrice": 39,
+ "tcgdexMissing": 53,
  "byLang": {
   "en": {
    "checked": 250,
    "agree": 236,
-   "corrected": 7,
-   "noPrice": 3,
-   "tcgdexMissing": 7
+   "corrected": 0,
+   "noPrice": 9,
+   "tcgdexMissing": 14
   },
   "ja": {
    "checked": 250,
    "agree": 211,
    "corrected": 0,
-   "noPrice": 29,
+   "noPrice": 30,
    "tcgdexMissing": 39
   }
  },
  "examples": [
   {
-   "card": "en:sm1-165",
-   "name": "Fire Energy",
-   "rarity": "Common",
-   "tcgdex": [
-    295671,
-    "Fire Energy",
-    6697,
-    0.06
-   ],
-   "final": [
-    407234,
-    "Fire Energy",
-    1745,
-    0.5
-   ],
-   "setExpansion": 1745,
-   "entry": [
-    0,
-    407014,
-    407124,
-    407234
-   ]
-  },
-  {
-   "card": "en:ex4-13",
-   "name": "Raichu",
-   "rarity": "Rare",
-   "tcgdex": [
-    275790,
-    "Solrock [Solar Eclipse | Cosmic Draw | Solar Blast]",
-    1540,
-    18.74
-   ],
-   "final": [
-    275990,
-    "Raichu [Spark | Kerzap]",
-    1542,
-    5.56
-   ],
-   "setExpansion": 1542,
-   "entry": [
-    275990,
-    275990
-   ]
-  },
-  {
-   "card": "en:np-12",
-   "name": "Pikachu",
-   "rarity": "Common",
-   "tcgdex": [
-    0,
-    null,
-    null,
-    0
-   ],
-   "final": [
-    275485,
-    "Pikachu [Agility | Thundershock]",
-    1608,
-    504.54
-   ],
-   "setExpansion": 1608,
-   "entry": [
-    275485,
-    275485,
-    573476
-   ]
-  },
-  {
-   "card": "en:pl4-95",
-   "name": "Arceus LV.X",
-   "rarity": "Rare Holo LV.X",
-   "tcgdex": [
-    0,
-    null,
-    null,
-    0
-   ],
-   "final": [
-    278967,
-    "Arceus LV.X [Multitype | Meteor Blast]",
-    1565,
-    12.28
-   ],
-   "setExpansion": 1565,
-   "entry": [
-    278967,
-    278966,
-    278967,
-    278968
-   ]
-  },
-  {
-   "card": "en:ex11-112",
-   "name": "Kyogre Star",
-   "rarity": "Rare",
-   "tcgdex": [
-    0,
-    null,
-    null,
-    0
-   ],
-   "final": [
-    0,
-    null,
-    null,
-    0
-   ],
-   "setExpansion": 1549
-  },
-  {
-   "card": "en:bwp-BW08",
-   "name": "Oshawott",
+   "card": "en:bwp-BW06",
+   "name": "Snivy",
    "rarity": "Common",
    "tcgdex": [
     0,
@@ -152,36 +41,14 @@
    "setExpansion": 1611,
    "entry": [
     0,
-    279923,
-    279929,
-    547306
+    279925,
+    279927,
+    547296
    ]
   },
   {
-   "card": "en:g1-RC5",
-   "name": "Charizard",
-   "rarity": "Uncommon",
-   "tcgdex": [
-    288405,
-    "Charizard EX [Flame Cloak | Burning Breath]",
-    1693,
-    38.64
-   ],
-   "final": [
-    288514,
-    "Charizard [Recall | Combustion Blast]",
-    1693,
-    23.01
-   ],
-   "setExpansion": 1693,
-   "entry": [
-    288514,
-    288514
-   ]
-  },
-  {
-   "card": "en:xy6-102",
-   "name": "M Latios EX",
+   "card": "en:g1-18",
+   "name": "M Blastoise EX",
    "rarity": "Ultra Rare",
    "tcgdex": [
     0,
@@ -195,101 +62,34 @@
     null,
     0
    ],
-   "setExpansion": 1649
+   "setExpansion": 1693
   },
   {
-   "card": "en:ex4-84",
-   "name": "Team Magma Technical Machine 01",
+   "card": "en:tk-xy-p-24",
+   "name": "Purugly",
    "rarity": "Uncommon",
    "tcgdex": [
-    275861,
-    "Wingull [Supersonic]",
-    1540,
-    0.51
-   ],
-   "final": [
-    276061,
-    "Team Magma Technical Machine 01",
-    1542,
-    0.87
-   ],
-   "setExpansion": 1542,
-   "entry": [
-    276061,
-    276061
-   ]
-  },
-  {
-   "card": "en:sm7.5-58",
-   "name": "Blaine’s Last Stand",
-   "rarity": "Rare",
-   "tcgdex": [
     0,
     null,
     null,
     0
    ],
    "final": [
-    363529,
-    "Blaine's Last Stand",
-    2351,
-    0.3
+    290287,
+    "Purugly [Slash | Nyan Press]",
+    1707,
+    0.17
    ],
-   "setExpansion": 2351,
+   "setExpansion": 1707,
    "entry": [
-    363529,
-    363529,
-    363540
+    290287,
+    290282,
+    290287
    ]
   },
   {
-   "card": "en:gym1-76",
-   "name": "Erika's Bellsprout",
-   "rarity": "Common",
-   "tcgdex": [
-    274152,
-    "Erika",
-    1529,
-    26.16
-   ],
-   "final": [
-    274212,
-    "Erika's Bellsprout [Careless Tackle]",
-    1529,
-    0.91
-   ],
-   "setExpansion": 1529,
-   "entry": [
-    274212,
-    274211,
-    274212
-   ]
-  },
-  {
-   "card": "en:ex4-3",
-   "name": "Team Aqua's Kyogre",
-   "rarity": "Holo Rare",
-   "tcgdex": [
-    275780,
-    "Cradily [Super Suction Cups | Lure Poison | Spiral Drain]",
-    1540,
-    10.01
-   ],
-   "final": [
-    275980,
-    "Team Aqua's Kyogre [Power Saver | Aqua Trip | Aqua Smash]",
-    1542,
-    7.91
-   ],
-   "setExpansion": 1542,
-   "entry": [
-    275980,
-    275980
-   ]
-  },
-  {
-   "card": "en:np-26",
-   "name": "Tropical Wind",
+   "card": "en:tk-xy-sy-7",
+   "name": "Fairy Energy",
    "rarity": "Common",
    "tcgdex": [
     0,
@@ -298,64 +98,84 @@
     0
    ],
    "final": [
-    275499,
-    "Tropical Wind",
-    1608,
-    340.96
+    0,
+    null,
+    null,
+    0
    ],
-   "setExpansion": 1608,
+   "setExpansion": 4154,
    "entry": [
-    275499,
-    275499
+    0,
+    564600
    ]
   },
   {
-   "card": "en:ex4-19",
-   "name": "Team Magma's Camerupt",
-   "rarity": "Rare",
+   "card": "en:tk-xy-sy-19",
+   "name": "Fletchling",
+   "rarity": "Common",
    "tcgdex": [
-    275796,
-    "Omastar [Pull Down | Hydrocannon]",
-    1540,
-    1.16
+    0,
+    null,
+    null,
+    0
    ],
    "final": [
-    275996,
-    "Team Magma's Camerupt [Overheat | Flame Ball]",
-    1542,
-    3.21
+    0,
+    null,
+    null,
+    0
    ],
-   "setExpansion": 1542,
+   "setExpansion": 4154,
    "entry": [
-    275996,
-    275996
+    0,
+    564584
    ]
   },
   {
-   "card": "ja:MF-011",
-   "name": "ミュウ",
+   "card": "en:bog-8",
+   "name": "Rocket’s Mewtwo",
    "rarity": "None",
    "tcgdex": [
-    908373,
-    "Mew [Psychic | 30C]",
-    6628,
+    0,
+    null,
+    null,
     0
    ],
    "final": [
-    908373,
-    "Mew [Psychic | 30C]",
-    6628,
+    0,
+    null,
+    null,
     0
    ],
-   "setExpansion": 6628,
+   "setExpansion": 1605,
    "entry": [
-    908373,
-    908373
+    0,
+    275418,
+    280574,
+    362866
    ]
   },
   {
-   "card": "ja:PMCG3-047",
-   "name": "リサイクル",
+   "card": "en:xy8-35",
+   "name": "M Glalie EX",
+   "rarity": "Ultra Rare",
+   "tcgdex": [
+    0,
+    null,
+    null,
+    0
+   ],
+   "final": [
+    0,
+    null,
+    null,
+    0
+   ],
+   "setExpansion": 1678
+  },
+  {
+   "card": "en:tk-xy-sy-2",
+   "name": "Fairy Energy",
    "rarity": "Common",
    "tcgdex": [
     0,
@@ -369,29 +189,15 @@
     null,
     0
    ],
-   "setExpansion": 4464
+   "setExpansion": 4154,
+   "entry": [
+    0,
+    564600
+   ]
   },
   {
-   "card": "ja:PCG1-005",
-   "name": "カクナ",
-   "rarity": "Uncommon",
-   "tcgdex": [
-    0,
-    null,
-    null,
-    0
-   ],
-   "final": [
-    0,
-    null,
-    null,
-    0
-   ],
-   "setExpansion": 5714
-  },
-  {
-   "card": "ja:VS1-089",
-   "name": "カレンのフレレオン",
+   "card": "en:bwp-BW33",
+   "name": "Riolu",
    "rarity": "Common",
    "tcgdex": [
     0,
@@ -400,16 +206,42 @@
     0
    ],
    "final": [
+    279935,
+    "Riolu [Run Around | Hook]",
+    1611,
+    24.5
+   ],
+   "setExpansion": 1611,
+   "entry": [
+    279935,
+    279935
+   ]
+  },
+  {
+   "card": "en:bwp-BW18",
+   "name": "Darumaka",
+   "rarity": "Common",
+   "tcgdex": [
     0,
     null,
     null,
     0
    ],
-   "setExpansion": 4168
+   "final": [
+    279918,
+    "Darumaka [Searing Flame]",
+    1611,
+    14.56
+   ],
+   "setExpansion": 1611,
+   "entry": [
+    279918,
+    279918
+   ]
   },
   {
-   "card": "ja:PCG4-072",
-   "name": "sudowoodo",
+   "card": "en:dp6-42",
+   "name": "Unown !",
    "rarity": "Rare",
    "tcgdex": [
     0,
@@ -418,21 +250,259 @@
     0
    ],
    "final": [
-    782777,
-    "Sudowoodo [Copy | Karate Chop]",
+    0,
+    null,
+    null,
+    0
+   ],
+   "setExpansion": 1560
+  },
+  {
+   "card": "en:tk-xy-n-30",
+   "name": "Noivern",
+   "rarity": "None",
+   "tcgdex": [
+    0,
+    null,
+    null,
+    0
+   ],
+   "final": [
+    281651,
+    "Noivern [Second Bite | Sonic Bazooka]",
+    1631,
+    1.5
+   ],
+   "setExpansion": 1631,
+   "entry": [
+    281651,
+    281617,
+    281651
+   ]
+  },
+  {
+   "card": "en:sm7-165",
+   "name": "Steven’s Resolve",
+   "rarity": "Ultra Rare",
+   "tcgdex": [
+    0,
+    null,
+    null,
+    0
+   ],
+   "final": [
+    0,
+    null,
+    null,
+    0
+   ],
+   "setExpansion": 2320,
+   "entry": [
+    0,
+    360407,
+    361402,
+    371635
+   ]
+  },
+  {
+   "card": "en:sm10-211",
+   "name": "Koga’s Trap",
+   "rarity": "Ultra Rare",
+   "tcgdex": [
+    0,
+    null,
+    null,
+    0
+   ],
+   "final": [
+    372492,
+    "Koga's Trap",
+    2437,
+    29.62
+   ],
+   "setExpansion": 2437,
+   "entry": [
+    372492,
+    372462,
+    372492
+   ]
+  },
+  {
+   "card": "ja:PCG4-027",
+   "name": "Politoed Ex",
+   "rarity": "Holo Rare",
+   "tcgdex": [
+    0,
+    null,
+    null,
+    0
+   ],
+   "final": [
+    782732,
+    "Politoed ex [Upward Lick | Punch and Run | Swallow Up]",
     5711,
-    24.81
+    57.84
    ],
    "setExpansion": 5711,
    "entry": [
-    782777,
-    782777
+    782732,
+    782732
    ]
   },
   {
-   "card": "ja:neo3-024",
-   "name": "チンチョウ",
+   "card": "ja:PCG4-024",
+   "name": "ジンクス",
+   "rarity": "Rare",
+   "tcgdex": [
+    0,
+    null,
+    null,
+    0
+   ],
+   "final": [
+    0,
+    null,
+    null,
+    0
+   ],
+   "setExpansion": 5711
+  },
+  {
+   "card": "ja:PMCG5-014",
+   "name": "エリカのラフレシア",
+   "rarity": "Holo Rare",
+   "tcgdex": [
+    0,
+    null,
+    null,
+    0
+   ],
+   "final": [
+    605125,
+    "Erika's Vileplume [Pollen Defense | Mega Drain]",
+    4466,
+    14.96
+   ],
+   "setExpansion": 4466,
+   "entry": [
+    605125,
+    605125
+   ]
+  },
+  {
+   "card": "ja:PCG2-006",
+   "name": "Wurmple",
    "rarity": "Common",
+   "tcgdex": [
+    0,
+    null,
+    null,
+    0
+   ],
+   "final": [
+    783515,
+    "Wurmple [Ascension | Miracle Essence]",
+    5713,
+    0.43
+   ],
+   "setExpansion": 5713,
+   "entry": [
+    783515,
+    783515
+   ]
+  },
+  {
+   "card": "ja:PCG1-012",
+   "name": "パラセクト",
+   "rarity": "Rare",
+   "tcgdex": [
+    0,
+    null,
+    null,
+    0
+   ],
+   "final": [
+    783653,
+    "Parasect [Energy Powder | Toxic Spore]",
+    5714,
+    3.57
+   ],
+   "setExpansion": 5714,
+   "entry": [
+    783653,
+    783653
+   ]
+  },
+  {
+   "card": "ja:SVLN-003",
+   "name": "マリル",
+   "rarity": "None",
+   "tcgdex": [
+    0,
+    null,
+    null,
+    0
+   ],
+   "final": [
+    785470,
+    "Marill [Rolling Tackle]",
+    5841,
+    0.35
+   ],
+   "setExpansion": 5841,
+   "entry": [
+    785470,
+    785470
+   ]
+  },
+  {
+   "card": "ja:SM2p-033",
+   "name": "ルガルガン",
+   "rarity": "None",
+   "tcgdex": [
+    561266,
+    "Lycanroc [Dangerous Claws | Corner]",
+    3946,
+    0
+   ],
+   "final": [
+    561266,
+    "Lycanroc [Dangerous Claws | Corner]",
+    3946,
+    0
+   ],
+   "setExpansion": 3946,
+   "entry": [
+    561266,
+    561266
+   ]
+  },
+  {
+   "card": "ja:PMCG6-052",
+   "name": "ナツメのルージュラ",
+   "rarity": "Uncommon",
+   "tcgdex": [
+    0,
+    null,
+    null,
+    0
+   ],
+   "final": [
+    605356,
+    "Sabrina's Jynx [Helping Hand | Hug]",
+    4467,
+    26.44
+   ],
+   "setExpansion": 4467,
+   "entry": [
+    605356,
+    605356
+   ]
+  },
+  {
+   "card": "ja:neo3-040",
+   "name": "シャックル",
+   "rarity": "Uncommon",
    "tcgdex": [
     0,
     null,
@@ -448,8 +518,8 @@
    "setExpansion": 4508
   },
   {
-   "card": "ja:web1-009",
-   "name": "wartortle",
+   "card": "ja:neo4-071",
+   "name": "グリガー",
    "rarity": "Common",
    "tcgdex": [
     0,
@@ -458,43 +528,39 @@
     0
    ],
    "final": [
-    571458,
-    "Wartortle [Bubble | Surf]",
-    4355,
-    159.97
+    0,
+    null,
+    null,
+    0
    ],
-   "setExpansion": 4355,
+   "setExpansion": 4509
+  },
+  {
+   "card": "ja:PMCG5-062",
+   "name": "マチスのイーブイ",
+   "rarity": "Uncommon",
+   "tcgdex": [
+    0,
+    null,
+    null,
+    0
+   ],
+   "final": [
+    605173,
+    "Lt. Surge's Eevee [Surprise | Scratch]",
+    4466,
+    9.44
+   ],
+   "setExpansion": 4466,
    "entry": [
-    571458,
-    571458
+    605173,
+    605173
    ]
   },
   {
-   "card": "ja:PMCG4-019",
-   "name": "コダック",
-   "rarity": "Common",
-   "tcgdex": [
-    0,
-    null,
-    null,
-    0
-   ],
-   "final": [
-    585062,
-    "Psyduck [Dizziness | Water Gun]",
-    4465,
-    7.43
-   ],
-   "setExpansion": 4465,
-   "entry": [
-    585062,
-    585062
-   ]
-  },
-  {
-   "card": "ja:SVLN-022",
-   "name": "ボスの指令",
-   "rarity": "None",
+   "card": "ja:PCG8-067",
+   "name": "暴風",
+   "rarity": "Uncommon",
    "tcgdex": [
     0,
     null,
@@ -507,52 +573,12 @@
     null,
     0
    ],
-   "setExpansion": 5841
+   "setExpansion": 5700
   },
   {
-   "card": "ja:PCG3-042",
-   "name": "ミスレアヴァス",
-   "rarity": "Rare",
-   "tcgdex": [
-    0,
-    null,
-    null,
-    0
-   ],
-   "final": [
-    0,
-    null,
-    null,
-    0
-   ],
-   "setExpansion": 5712
-  },
-  {
-   "card": "ja:SM5p-032",
-   "name": "ドクロッグ",
-   "rarity": "None",
-   "tcgdex": [
-    559782,
-    "Toxicroak [Poison Jab | Exact Revenge]",
-    3901,
-    0
-   ],
-   "final": [
-    559782,
-    "Toxicroak [Poison Jab | Exact Revenge]",
-    3901,
-    0
-   ],
-   "setExpansion": 3901,
-   "entry": [
-    559782,
-    559782
-   ]
-  },
-  {
-   "card": "ja:neo1-094",
-   "name": "闇のエネルギー",
-   "rarity": "Rare",
+   "card": "ja:neo1-034",
+   "name": "アズマリル",
+   "rarity": "Holo Rare",
    "tcgdex": [
     0,
     null,
@@ -568,52 +594,8 @@
    "setExpansion": 4506
   },
   {
-   "card": "ja:PMCG4-040",
-   "name": "ワンリキー",
-   "rarity": "Common",
-   "tcgdex": [
-    0,
-    null,
-    null,
-    0
-   ],
-   "final": [
-    585116,
-    "Machop [Punch | Kick]",
-    4465,
-    1.1
-   ],
-   "setExpansion": 4465,
-   "entry": [
-    585116,
-    585116
-   ]
-  },
-  {
-   "card": "ja:VS1-037",
-   "name": "チャックのグランブル",
-   "rarity": "Common",
-   "tcgdex": [
-    0,
-    null,
-    null,
-    0
-   ],
-   "final": [
-    554393,
-    "Chuck's Granbull [Roar | Chomp]",
-    4168,
-    12.84
-   ],
-   "setExpansion": 4168,
-   "entry": [
-    554393,
-    554393
-   ]
-  },
-  {
-   "card": "ja:PMCG2-043",
-   "name": "ピジョット",
+   "card": "ja:PCG8-049",
+   "name": "ブラストワーズ（デルタ種）",
    "rarity": "Holo Rare",
    "tcgdex": [
     0,
@@ -622,243 +604,61 @@
     0
    ],
    "final": [
-    584692,
-    "Pidgeot [Wing Attack | Hurricane]",
-    4463,
-    22.04
-   ],
-   "setExpansion": 4463,
-   "entry": [
-    584692,
-    584692
-   ]
-  },
-  {
-   "card": "ja:PMCG2-003",
-   "name": "パラス",
-   "rarity": "Common",
-   "tcgdex": [
     0,
     null,
     null,
     0
    ],
-   "final": [
-    584580,
-    "Paras [Scratch | Spore]",
-    4463,
-    0.62
-   ],
-   "setExpansion": 4463,
-   "entry": [
-    584580,
-    584580
-   ]
+   "setExpansion": 5700
   },
   {
-   "card": "ja:PCG2-011",
-   "name": "shroomish",
-   "rarity": "Common",
-   "tcgdex": [
-    0,
-    null,
-    null,
-    0
-   ],
-   "final": [
-    783520,
-    "Shroomish [Stun Spore | Trip Over]",
-    5713,
-    1.38
-   ],
-   "setExpansion": 5713,
-   "entry": [
-    783520,
-    783520
-   ]
-  },
-  {
-   "card": "ja:PCG3-075",
-   "name": "驚き！  タイムマシン",
-   "rarity": "Uncommon",
-   "tcgdex": [
-    0,
-    null,
-    null,
-    0
-   ],
-   "final": [
-    0,
-    null,
-    null,
-    0
-   ],
-   "setExpansion": 5712
-  },
-  {
-   "card": "ja:MC-147",
-   "name": "スコヴィランex",
+   "card": "ja:SM1p-001",
+   "name": "モクロー",
    "rarity": "None",
    "tcgdex": [
-    863443,
-    "Scovillain ex [Double Type | Spicy Rage]",
+    561529,
+    "Rowlet [Tackle | Leafage]",
+    3961,
+    0
+   ],
+   "final": [
+    561529,
+    "Rowlet [Tackle | Leafage]",
+    3961,
+    0
+   ],
+   "setExpansion": 3961,
+   "entry": [
+    561529,
+    561529
+   ]
+  },
+  {
+   "card": "ja:MC-305",
+   "name": "バネブー",
+   "rarity": "None",
+   "tcgdex": [
+    863607,
+    "Spoink [Triple Spin]",
     6381,
     0
    ],
    "final": [
-    863443,
-    "Scovillain ex [Double Type | Spicy Rage]",
+    863607,
+    "Spoink [Triple Spin]",
     6381,
     0
    ],
    "setExpansion": 6381,
    "entry": [
-    863443,
-    863443
+    863607,
+    863607
    ]
   },
   {
-   "card": "ja:neo3-043",
-   "name": "マークロウ",
-   "rarity": "Common",
-   "tcgdex": [
-    0,
-    null,
-    null,
-    0
-   ],
-   "final": [
-    0,
-    null,
-    null,
-    0
-   ],
-   "setExpansion": 4508
-  },
-  {
-   "card": "ja:SVLS-008",
-   "name": "レジスチル",
+   "card": "ja:VS1-143",
+   "name": "金属エネルギー",
    "rarity": "None",
-   "tcgdex": [
-    0,
-    null,
-    null,
-    0
-   ],
-   "final": [
-    785525,
-    "Registeel [Raging Hammer]",
-    5842,
-    2.85
-   ],
-   "setExpansion": 5842,
-   "entry": [
-    785525,
-    785525
-   ]
-  },
-  {
-   "card": "ja:PMCG6-050",
-   "name": "ナツメのゴースト",
-   "rarity": "Uncommon",
-   "tcgdex": [
-    0,
-    null,
-    null,
-    0
-   ],
-   "final": [
-    605354,
-    "Sabrina's Haunter [Night Spirits]",
-    4467,
-    10.44
-   ],
-   "setExpansion": 4467,
-   "entry": [
-    605354,
-    605354
-   ]
-  },
-  {
-   "card": "ja:neo3-032",
-   "name": "b",
-   "rarity": "Uncommon",
-   "tcgdex": [
-    0,
-    null,
-    null,
-    0
-   ],
-   "final": [
-    0,
-    null,
-    null,
-    0
-   ],
-   "setExpansion": 4508
-  },
-  {
-   "card": "ja:PMCG6-023",
-   "name": "キョウのベトベトン",
-   "rarity": "Rare",
-   "tcgdex": [
-    0,
-    null,
-    null,
-    0
-   ],
-   "final": [
-    605322,
-    "Koga's Muk [Energy Drain | Sludge Whirlpool]",
-    4467,
-    5.87
-   ],
-   "setExpansion": 4467,
-   "entry": [
-    605322,
-    605322
-   ]
-  },
-  {
-   "card": "ja:PCG2-004",
-   "name": "おしっこ",
-   "rarity": "Rare",
-   "tcgdex": [
-    0,
-    null,
-    null,
-    0
-   ],
-   "final": [
-    0,
-    null,
-    null,
-    0
-   ],
-   "setExpansion": 5713
-  },
-  {
-   "card": "ja:neo4-083",
-   "name": "ダークシゾール",
-   "rarity": "Holo Rare",
-   "tcgdex": [
-    0,
-    null,
-    null,
-    0
-   ],
-   "final": [
-    0,
-    null,
-    null,
-    0
-   ],
-   "setExpansion": 4509
-  },
-  {
-   "card": "ja:VS1-029",
-   "name": "ジャスミンのエレクトアバズ",
-   "rarity": "Common",
    "tcgdex": [
     0,
     null,
@@ -872,238 +672,6 @@
     0
    ],
    "setExpansion": 4168
-  },
-  {
-   "card": "ja:PCG2-066",
-   "name": "ラティオススター",
-   "rarity": "Shiny rare",
-   "tcgdex": [
-    0,
-    null,
-    null,
-    0
-   ],
-   "final": [
-    0,
-    null,
-    null,
-    0
-   ],
-   "setExpansion": 5713
-  },
-  {
-   "card": "ja:SV-P-176",
-   "name": "基本炎エネルギー",
-   "rarity": "Promo",
-   "tcgdex": [
-    778402,
-    "Basic Fire Energy",
-    5212,
-    0
-   ],
-   "final": [
-    778402,
-    "Basic Fire Energy",
-    5212,
-    0
-   ],
-   "setExpansion": 5212
-  },
-  {
-   "card": "ja:neo4-016",
-   "name": "シンダキル",
-   "rarity": "Common",
-   "tcgdex": [
-    0,
-    null,
-    null,
-    0
-   ],
-   "final": [
-    0,
-    null,
-    null,
-    0
-   ],
-   "setExpansion": 4509
-  },
-  {
-   "card": "ja:PCG4-095",
-   "name": "Steelix Ex",
-   "rarity": "Holo Rare",
-   "tcgdex": [
-    0,
-    null,
-    null,
-    0
-   ],
-   "final": [
-    782800,
-    "Steelix ex [Poison Resistance | Metal Charge | Mudslide]",
-    5711,
-    79.64
-   ],
-   "setExpansion": 5711,
-   "entry": [
-    782800,
-    782800
-   ]
-  },
-  {
-   "card": "ja:M-P-049",
-   "name": "逆境ほけん",
-   "rarity": "Promo",
-   "tcgdex": [
-    0,
-    null,
-    null,
-    0
-   ],
-   "final": [
-    0,
-    null,
-    null,
-    0
-   ],
-   "setExpansion": 6230
-  },
-  {
-   "card": "ja:PCG3-027",
-   "name": "quagsire",
-   "rarity": "Rare",
-   "tcgdex": [
-    0,
-    null,
-    null,
-    0
-   ],
-   "final": [
-    783306,
-    "Quagsire [Saturation | Hyper Pump]",
-    5712,
-    10.77
-   ],
-   "setExpansion": 5712,
-   "entry": [
-    783306,
-    783306
-   ]
-  },
-  {
-   "card": "ja:neo1-003",
-   "name": "レディバ",
-   "rarity": "Common",
-   "tcgdex": [
-    0,
-    null,
-    null,
-    0
-   ],
-   "final": [
-    606403,
-    "Ledyba [Supersonic | Comet Punch]",
-    4506,
-    0.66
-   ],
-   "setExpansion": 4506,
-   "entry": [
-    606403,
-    606403
-   ]
-  },
-  {
-   "card": "ja:PMCG3-046",
-   "name": "なにかの化石",
-   "rarity": "Common",
-   "tcgdex": [
-    0,
-    null,
-    null,
-    0
-   ],
-   "final": [
-    0,
-    null,
-    null,
-    0
-   ],
-   "setExpansion": 4464
-  },
-  {
-   "card": "ja:SM5p-042",
-   "name": "鋼鉄のフライパン",
-   "rarity": "None",
-   "tcgdex": [
-    559792,
-    "Metal Frying Pan",
-    3901,
-    0
-   ],
-   "final": [
-    559792,
-    "Metal Frying Pan",
-    3901,
-    0
-   ],
-   "setExpansion": 3901
-  },
-  {
-   "card": "ja:web1-037",
-   "name": "ダークアラカザム",
-   "rarity": "Rare",
-   "tcgdex": [
-    0,
-    null,
-    null,
-    0
-   ],
-   "final": [
-    0,
-    null,
-    null,
-    0
-   ],
-   "setExpansion": 4355
-  },
-  {
-   "card": "ja:MF-PSY",
-   "name": "基本超エネルギー",
-   "rarity": "None",
-   "tcgdex": [
-    908406,
-    "Basic Psychic Energy",
-    6628,
-    0
-   ],
-   "final": [
-    908406,
-    "Basic Psychic Energy",
-    6628,
-    0
-   ],
-   "setExpansion": 6628
-  },
-  {
-   "card": "ja:PMCG6-033",
-   "name": "カツラのキュウコン",
-   "rarity": "Rare",
-   "tcgdex": [
-    0,
-    null,
-    null,
-    0
-   ],
-   "final": [
-    605332,
-    "Blaine's Ninetales [Healing Fire | Burn Up]",
-    4467,
-    9.44
-   ],
-   "setExpansion": 4467,
-   "entry": [
-    605332,
-    605332
-   ]
   },
   {
    "card": "ja:PCG3-071",
@@ -1124,8 +692,187 @@
    "setExpansion": 5712
   },
   {
-   "card": "ja:PCG6-080",
-   "name": "ホロン農家",
+   "card": "ja:PMCG2-028",
+   "name": "マンキー",
+   "rarity": "Common",
+   "tcgdex": [
+    0,
+    null,
+    null,
+    0
+   ],
+   "final": [
+    584677,
+    "Mankey [Peek | Scratch]",
+    4463,
+    0.7
+   ],
+   "setExpansion": 4463,
+   "entry": [
+    584677,
+    584677
+   ]
+  },
+  {
+   "card": "ja:PCG1-065",
+   "name": "クリーフ",
+   "rarity": "Common",
+   "tcgdex": [
+    0,
+    null,
+    null,
+    0
+   ],
+   "final": [
+    0,
+    null,
+    null,
+    0
+   ],
+   "setExpansion": 5714
+  },
+  {
+   "card": "ja:M-P-014",
+   "name": "基本闘エネルギー",
+   "rarity": "Promo",
+   "tcgdex": [
+    839252,
+    "Basic Fighting Energy",
+    6230,
+    0
+   ],
+   "final": [
+    839252,
+    "Basic Fighting Energy",
+    6230,
+    0
+   ],
+   "setExpansion": 6230
+  },
+  {
+   "card": "ja:MF-022",
+   "name": "ジヘッド",
+   "rarity": "None",
+   "tcgdex": [
+    908384,
+    "Zweilous [Bite | Hammer In]",
+    6628,
+    0
+   ],
+   "final": [
+    908384,
+    "Zweilous [Bite | Hammer In]",
+    6628,
+    0
+   ],
+   "setExpansion": 6628,
+   "entry": [
+    908384,
+    908384
+   ]
+  },
+  {
+   "card": "ja:M-P-069",
+   "name": "パワープロテイン",
+   "rarity": "Promo",
+   "tcgdex": [
+    867912,
+    "Premium Power Pro",
+    6230,
+    0
+   ],
+   "final": [
+    867912,
+    "Premium Power Pro",
+    6230,
+    0
+   ],
+   "setExpansion": 6230
+  },
+  {
+   "card": "ja:PCG6-008",
+   "name": "volbeat",
+   "rarity": "Rare",
+   "tcgdex": [
+    0,
+    null,
+    null,
+    0
+   ],
+   "final": [
+    764997,
+    "Volbeat [Extra Protection | Swift]",
+    5709,
+    12.97
+   ],
+   "setExpansion": 5709,
+   "entry": [
+    764997,
+    764997
+   ]
+  },
+  {
+   "card": "ja:PMCG5-002",
+   "name": "エリカのナゾノクサ",
+   "rarity": "Common",
+   "tcgdex": [
+    0,
+    null,
+    null,
+    0
+   ],
+   "final": [
+    605113,
+    "Erika's Oddish [Strange Powder]",
+    4466,
+    1.76
+   ],
+   "setExpansion": 4466,
+   "entry": [
+    605113,
+    605113,
+    605114
+   ]
+  },
+  {
+   "card": "ja:neo4-050",
+   "name": "l",
+   "rarity": "Common",
+   "tcgdex": [
+    0,
+    null,
+    null,
+    0
+   ],
+   "final": [
+    0,
+    null,
+    null,
+    0
+   ],
+   "setExpansion": 4509
+  },
+  {
+   "card": "ja:PCG5-028",
+   "name": "シーレオ",
+   "rarity": "Rare",
+   "tcgdex": [
+    0,
+    null,
+    null,
+    0
+   ],
+   "final": [
+    0,
+    null,
+    null,
+    0
+   ],
+   "setExpansion": 5710
+  },
+  {
+   "card": "ja:PMCG1-079",
+   "name": "ディフェンダー",
    "rarity": "Uncommon",
    "tcgdex": [
     0,
@@ -1139,11 +886,55 @@
     null,
     0
    ],
-   "setExpansion": 5709
+   "setExpansion": 4169
   },
   {
-   "card": "ja:neo3-017",
-   "name": "航海",
+   "card": "ja:PMCG6-010",
+   "name": "エリカのフシギソウ",
+   "rarity": "Uncommon",
+   "tcgdex": [
+    0,
+    null,
+    null,
+    0
+   ],
+   "final": [
+    605309,
+    "Erika's Ivysaur [Relaxing Scent | Double Razor Leaf]",
+    4467,
+    6.82
+   ],
+   "setExpansion": 4467,
+   "entry": [
+    605309,
+    605309
+   ]
+  },
+  {
+   "card": "ja:SVK-006",
+   "name": "ミュウex",
+   "rarity": "None",
+   "tcgdex": [
+    0,
+    null,
+    null,
+    0
+   ],
+   "final": [
+    779895,
+    "Mew ex [Restart | Genome Hacking]",
+    5835,
+    1.91
+   ],
+   "setExpansion": 5835,
+   "entry": [
+    779895,
+    779895
+   ]
+  },
+  {
+   "card": "ja:neo4-059",
+   "name": "Q",
    "rarity": "Uncommon",
    "tcgdex": [
     0,
@@ -1157,11 +948,77 @@
     null,
     0
    ],
-   "setExpansion": 4508
+   "setExpansion": 4509
   },
   {
-   "card": "ja:VS1-055",
-   "name": "サブリナのXatu",
+   "card": "ja:SM4p-034",
+   "name": "アローラベトベター",
+   "rarity": "None",
+   "tcgdex": [
+    560067,
+    "Alolan Grimer [Super Poison Breath | Pound]",
+    3916,
+    0
+   ],
+   "final": [
+    560067,
+    "Alolan Grimer [Super Poison Breath | Pound]",
+    3916,
+    0
+   ],
+   "setExpansion": 3916,
+   "entry": [
+    560067,
+    560067
+   ]
+  },
+  {
+   "card": "ja:PCG1-008",
+   "name": "ニドリーナ",
+   "rarity": "Rare",
+   "tcgdex": [
+    0,
+    null,
+    null,
+    0
+   ],
+   "final": [
+    783649,
+    "Nidorina [Scratch | Fast Evolution]",
+    5714,
+    2.63
+   ],
+   "setExpansion": 5714,
+   "entry": [
+    783649,
+    783649
+   ]
+  },
+  {
+   "card": "ja:PMCG4-018",
+   "name": "ゼニガメ",
+   "rarity": "Common",
+   "tcgdex": [
+    0,
+    null,
+    null,
+    0
+   ],
+   "final": [
+    585061,
+    "Squirtle [Shell Attack]",
+    4465,
+    7.06
+   ],
+   "setExpansion": 4465,
+   "entry": [
+    585061,
+    585061
+   ]
+  },
+  {
+   "card": "ja:VS1-039",
+   "name": "プライスのデューゴン",
    "rarity": "Common",
    "tcgdex": [
     0,
@@ -1178,26 +1035,8 @@
    "setExpansion": 4168
   },
   {
-   "card": "ja:PMCG6-081",
-   "name": "カツラの奥の手",
-   "rarity": "Uncommon",
-   "tcgdex": [
-    0,
-    null,
-    null,
-    0
-   ],
-   "final": [
-    0,
-    null,
-    null,
-    0
-   ],
-   "setExpansion": 4467
-  },
-  {
-   "card": "ja:VS1-013",
-   "name": "Bugsy's Scizor",
+   "card": "ja:neo1-057",
+   "name": "Steelix",
    "rarity": "Holo Rare",
    "tcgdex": [
     0,
@@ -1206,16 +1045,252 @@
     0
    ],
    "final": [
-    554323,
-    "Bugsy's Scizor [Slash | Steel Headbutt]",
-    4168,
-    342.6
+    606457,
+    "Steelix [Tackle | Tail Crush]",
+    4506,
+    13.88
    ],
-   "setExpansion": 4168,
+   "setExpansion": 4506,
    "entry": [
-    554323,
-    554323
+    606457,
+    606457
    ]
+  },
+  {
+   "card": "ja:PMCG4-014",
+   "name": "わるいギャロップ",
+   "rarity": "Common",
+   "tcgdex": [
+    0,
+    null,
+    null,
+    0
+   ],
+   "final": [
+    585044,
+    "Dark Rapidash [Rear Kick | Flame Pillar]",
+    4465,
+    1.52
+   ],
+   "setExpansion": 4465,
+   "entry": [
+    585044,
+    585044
+   ]
+  },
+  {
+   "card": "ja:PMCG1-020",
+   "name": "ブーバー",
+   "rarity": "Uncommon",
+   "tcgdex": [
+    0,
+    null,
+    null,
+    0
+   ],
+   "final": [
+    557670,
+    "Magmar [Fire Punch | Flamethrower]",
+    4169,
+    2.3
+   ],
+   "setExpansion": 4169,
+   "entry": [
+    557670,
+    557670
+   ]
+  },
+  {
+   "card": "ja:SM4p-047",
+   "name": "コスモウム",
+   "rarity": "None",
+   "tcgdex": [
+    560080,
+    "Cosmoem [Teleport]",
+    3916,
+    0
+   ],
+   "final": [
+    560080,
+    "Cosmoem [Teleport]",
+    3916,
+    0
+   ],
+   "setExpansion": 3916,
+   "entry": [
+    560080,
+    560080
+   ]
+  },
+  {
+   "card": "ja:PCG1-031",
+   "name": "クロイスター",
+   "rarity": "Holo Rare",
+   "tcgdex": [
+    0,
+    null,
+    null,
+    0
+   ],
+   "final": [
+    0,
+    null,
+    null,
+    0
+   ],
+   "setExpansion": 5714
+  },
+  {
+   "card": "ja:VS1-073",
+   "name": "ウィルのexeggutor",
+   "rarity": "Common",
+   "tcgdex": [
+    0,
+    null,
+    null,
+    0
+   ],
+   "final": [
+    0,
+    null,
+    null,
+    0
+   ],
+   "setExpansion": 4168
+  },
+  {
+   "card": "ja:VS1-014",
+   "name": "ホイットニーのクレファー",
+   "rarity": "Common",
+   "tcgdex": [
+    0,
+    null,
+    null,
+    0
+   ],
+   "final": [
+    0,
+    null,
+    null,
+    0
+   ],
+   "setExpansion": 4168
+  },
+  {
+   "card": "ja:neo1-075",
+   "name": "二重突風",
+   "rarity": "Common",
+   "tcgdex": [
+    0,
+    null,
+    null,
+    0
+   ],
+   "final": [
+    0,
+    null,
+    null,
+    0
+   ],
+   "setExpansion": 4506
+  },
+  {
+   "card": "ja:PCG6-070",
+   "name": "マイティエナ（デルタ種）",
+   "rarity": "Holo Rare",
+   "tcgdex": [
+    0,
+    null,
+    null,
+    0
+   ],
+   "final": [
+    0,
+    null,
+    null,
+    0
+   ],
+   "setExpansion": 5709
+  },
+  {
+   "card": "ja:SV-P-069",
+   "name": "グレイシア",
+   "rarity": "Promo",
+   "tcgdex": [
+    708484,
+    "Glaceon [Icy Wind]",
+    5212,
+    0
+   ],
+   "final": [
+    708484,
+    "Glaceon [Icy Wind]",
+    5212,
+    0
+   ],
+   "setExpansion": 5212,
+   "entry": [
+    708484,
+    708484
+   ]
+  },
+  {
+   "card": "ja:PCG8-035",
+   "name": "spoink",
+   "rarity": "Common",
+   "tcgdex": [
+    0,
+    null,
+    null,
+    0
+   ],
+   "final": [
+    762599,
+    "Spoink [Psywave | Ram]",
+    5700,
+    1.26
+   ],
+   "setExpansion": 5700,
+   "entry": [
+    762599,
+    762599
+   ]
+  },
+  {
+   "card": "ja:PCG3-054",
+   "name": "セントレット",
+   "rarity": "Common",
+   "tcgdex": [
+    0,
+    null,
+    null,
+    0
+   ],
+   "final": [
+    0,
+    null,
+    null,
+    0
+   ],
+   "setExpansion": 5712
+  },
+  {
+   "card": "ja:PCG4-014",
+   "name": "染色",
+   "rarity": "Holo Rare",
+   "tcgdex": [
+    0,
+    null,
+    null,
+    0
+   ],
+   "final": [
+    0,
+    null,
+    null,
+    0
+   ],
+   "setExpansion": 5711
   }
  ]
 }
